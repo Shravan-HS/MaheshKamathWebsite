@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+}
+
+header {
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.highlight:hover {
+    color: yellow;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+}
+
+h2 {
+    color: #1e90ff;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #1e90ff;
+    color: white;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.skills span:hover {
+    background-color: #0b5ed7;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e90ff;
+    color: white;
+}
